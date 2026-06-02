@@ -291,6 +291,9 @@ com\.nvidia\..*
 
 # OPLUS adds
 com\.oplus\..*
+com\.color\..*
+oplus\..*
+vendor\.oplus\..*
 
 # QC adds
 com.qualcomm.qti
